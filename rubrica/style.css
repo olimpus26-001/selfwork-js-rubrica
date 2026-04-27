@@ -1,0 +1,64 @@
+/* variabili colori */
+:root{
+    --grn: rgb(102, 101, 71);
+    --ylw: rgb(255, 254, 179);
+    --blu: rgb(1, 18, 26);
+}
+
+/* personalizzazioni sezioni */
+
+body{
+    background-color: var(--grn);
+}
+
+main{
+    background-color: var(--ylw);
+}
+
+h1, h3, button {
+    color: var(--blu);
+    font-family: tangerine, sans-serif;
+}
+
+h1{
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-top: 10px;
+    background-image: -webkit-linear-gradient(rgb(255, 254, 179), #FFE28A);
+}
+
+h3{
+    margin: 0;
+    padding: 0;
+}
+
+.main-custom{
+    height: 80px;
+}
+
+button{
+    height: 40px;
+    width: 200px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+button:hover{
+    background-color: var(--blu);
+    color: var(--ylw);
+
+}
+
+.card-custom{
+    background-color: var(--ylw);
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.icon{
+    cursor: pointer;
+}
